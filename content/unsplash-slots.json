@@ -1,0 +1,47 @@
+[
+  {
+    "slot": "hero-main",
+    "keyword": "sound waves ocean blue technology abstract",
+    "orientation": "landscape"
+  },
+  {
+    "slot": "feature-noise-cancel",
+    "keyword": "person wearing earbuds quiet cafe focus concentration",
+    "orientation": "landscape"
+  },
+  {
+    "slot": "feature-adaptive",
+    "keyword": "person walking city street wearing earphones",
+    "orientation": "landscape"
+  },
+  {
+    "slot": "feature-app",
+    "keyword": "smartphone app interface health technology",
+    "orientation": "portrait"
+  },
+  {
+    "slot": "feature-battery",
+    "keyword": "wireless charging case earbuds technology minimal",
+    "orientation": "landscape"
+  },
+  {
+    "slot": "feature-accessibility",
+    "keyword": "elderly person smiling technology joy outdoor",
+    "orientation": "landscape"
+  },
+  {
+    "slot": "feature-audio",
+    "keyword": "audio equipment sound waves teal blue professional",
+    "orientation": "landscape"
+  },
+  {
+    "slot": "about-team",
+    "keyword": "diverse team collaboration technology office",
+    "orientation": "landscape"
+  },
+  {
+    "slot": "about-mission",
+    "keyword": "sound ocean waves light abstract teal",
+    "orientation": "landscape"
+  }
+]

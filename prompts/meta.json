@@ -1,0 +1,24 @@
+{
+  "mode": "live-generate",
+  "project": "echosense",
+  "archetype": "G",
+  "gRenderMode": "scrub-cinematic",
+  "styleId": "S10",
+  "sceneVariant": "V3",
+  "colorPalette": "ocean-mint",
+  "swatches": ["#EAF7F5", "#A8D9D0", "#2E7F8C", "#0E3A47"],
+  "keyframePrompt": "Cinematic ocean cyan drift — deep teal bioluminescent water, sound waves rippling outward from center, motion blur, hyper-realistic, 8K, photographic, dark navy to mint gradient atmosphere, S10 dreamy surreal",
+  "scenePrompts": [
+    "Opening frame: deep teal ocean at golden hour, gentle sound wave ripples expanding outward, bioluminescent particles, dark navy depth, cinematic",
+    "Chapter 2: close-up neural network visualization dissolving into ocean waves, teal blue cyan gradient, ethereal light",
+    "Chapter 3: diverse group of people in peaceful outdoor setting, clear sky, candid joy, soft teal color grade",
+    "Chapter 4: minimalist product shot — sleek white earbuds on dark teal surface, wireless charging case, studio lighting",
+    "Chapter 5: aerial ocean view at dusk, concentric sound wave circles expanding across water, hope and clarity"
+  ],
+  "frameCount": 120,
+  "fps": 24,
+  "duration": 5,
+  "outputPattern": "public/frames/frame_{n}.jpg",
+  "padLength": 4,
+  "quality": 85
+}

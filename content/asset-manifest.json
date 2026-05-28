@@ -1,0 +1,10 @@
+{
+  "images": {},
+  "videos": {
+    "scene-1": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/d017ba2f-7ecc-489a-b8a4-39186157cccd/videos/scene-1.mp4",
+    "final": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/d017ba2f-7ecc-489a-b8a4-39186157cccd/videos/final.mp4"
+  },
+  "frames": {},
+  "bucket": "site-assets",
+  "projectId": "d017ba2f-7ecc-489a-b8a4-39186157cccd"
+}

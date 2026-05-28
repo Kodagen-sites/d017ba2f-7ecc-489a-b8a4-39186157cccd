@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Brand tokens — Ocean & Mint palette ──────────────────── */
+:root {
+  /* Palette */
+  --bg-primary:   #EAF7F5;
+  --bg-secondary: #A8D9D0;
+  --bg-tertiary:  #0E3A47;
+  --bg-accent:    #2E7F8C;
+
+  /* Semantic color tokens */
+  --color-primary: #2E7F8C;
+  --color-accent:  #A8D9D0;
+  --color-dark:    #0E3A47;
+  --color-cream:   #EAF7F5;
+
+  /* ScrollCanvas background (dark while loading video) */
+  --bg-color: #0E3A47;
+  --fg-color: #ffffff;
+
+  /* Text on light sections */
+  --text-body:   #0E3A47;
+  --text-muted:  rgba(14, 58, 71, 0.6);
+  --text-eyebrow: #2E7F8C;
+
+  /* Text on dark sections / hero */
+  --text-hero:   #ffffff;
+  --text-hero-muted: rgba(255, 255, 255, 0.72);
+
+  /* Legacy aliases for header/button variants */
+  --primary-color:  #2E7F8C;
+  --accent-color:   #A8D9D0;
+  --bg-surface:     rgba(234, 247, 245, 0.85);
+}
+
+/* ── Reset & base ──────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-body);
+  font-family: var(--font-work-sans, 'Work Sans'), system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+/* ── Section padding — clamped, never cavernous ───────────── */
+.section-pad {
+  padding-block: clamp(48px, 6vw, 96px);
+}
+
+/* ── Typography utilities ──────────────────────────────────── */
+.font-display {
+  font-family: var(--font-instrument, 'Instrument Serif'), Georgia, serif;
+}
+
+.font-body {
+  font-family: var(--font-work-sans, 'Work Sans'), system-ui, sans-serif;
+}
+
+/* ── Dark section overrides ────────────────────────────────── */
+.section-dark {
+  background-color: var(--bg-tertiary);
+  color: #ffffff;
+}
+
+.section-teal {
+  background-color: var(--bg-secondary);
+  color: var(--bg-tertiary);
+}
+
+/* ── Smooth image rendering ────────────────────────────────── */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ── Focus visible outline ─────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ── Reduced motion ────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ── Custom scrollbar (dark sections) ─────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-tertiary); }
+::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 3px; }
